@@ -29,5 +29,10 @@ CFLAGS_DBG =
 CFLAGS += -DISR_STACKSIZE=1024U
 #CFLAGS += -DSX127X_STACKSIZE=1024U
 
+# Désactiver le warning format-truncation pour GCC strict
+CFLAGS += -Wno-error=format-truncation
+
+# Modules pour le relay mesh
+USEMODULE += xtimer
 
 include $(RIOTBASE)/Makefile.include
